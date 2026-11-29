@@ -1,0 +1,6 @@
+total 2
+drwxr-xr-x 1 ThinkPad 197121  0 Nov 29 15:57 ./
+drwxr-xr-x 1 ThinkPad 197121  0 Nov 29 15:57 ../
+-rw-r--r-- 1 ThinkPad 197121 12 Nov 29 15:57 hello.txt
+-rw-r--r-- 1 ThinkPad 197121 12 Nov 29 15:57 renamed.txt
+drwxr-xr-x 1 ThinkPad 197121  0 Nov 29 15:57 test_dir/

@@ -1,0 +1,10 @@
+Name: Khalid Hussain
+Course: B.Tech CSE, K.R. Mangalam University
+ThinkPad
+DESKTOP-DI9VMTO
+MINGW64_NT-10.0-22621 DESKTOP-DI9VMTO 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+/c/Users/ThinkPad/DeveloperPortfolio/Linux
+Sun Nov 29 15:45:47 IST 2026
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  149G   79G   70G  53% /
+D:                    329G  106M  328G   1% /d
