@@ -1,30 +1,32 @@
-# Khalid Hussain — Developer Portfolio
+# Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+**Khalid Hussain** | Roll No. 2601010096 | B.Tech CSE, K.R. Mangalam University (Section C)
 
----
+First-year CS student building skills in Linux, Bash, Git, Python and REST APIs. Goal: become a Full-Stack Developer.
 
-## Repository Index
+## Structure
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/khalidhussain9518-afk/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/khalidhussain9518-afk/developer-portfolio) | This portfolio index | Markdown | Active |
+| Folder | Contents |
+|---|---|
+| Linux/ | System profile and Linux command outputs |
+| ShellScripts/ | Bash automation scripts |
+| API/ | Python script and GitHub API JSON response |
+| Portfolio/ | Resume, learning roadmap, LinkedIn screenshot |
+| Screenshots/ | Supporting screenshots for all sections |
 
----
+## How to run
 
-## Current Skills
+    bash ShellScripts/system_info.sh
+    bash ShellScripts/backup.sh Linux
+    bash ShellScripts/file_organizer.sh
+    python API/fetch_api.py
 
-- Python — Beginner
-- Linux / Bash — Beginner
-- Git / GitHub — Beginner
+## Skills
 
----
+Linux, Bash, Git, GitHub, Python, REST APIs, Markdown, HTML/CSS
 
-## Learning Roadmap
+## Links
 
-Currently learning programming fundamentals, Linux, Git and GitHub.
-
-## Progress Tracker
-
-More projects and coding progress will be added as I continue learning.
+- LinkedIn: https://www.linkedin.com/in/khalid-hussain-641556430
+- GitHub: https://github.com/khalidhussain9518-afk
+- Live portfolio site: https://khalidhussain9518-afk.github.io/DeveloperPortfolio/
